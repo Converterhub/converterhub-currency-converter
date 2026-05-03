@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect width="256" height="256" rx="48" fill="#046BD2"/>
+  <g fill="#FFFFFF">
+    <!-- Up arrow -->
+    <path d="M76 76 L100 52 L124 76 L112 76 L112 152 L88 152 L88 76 Z"/>
+    <!-- Down arrow -->
+    <path d="M180 180 L156 204 L132 180 L144 180 L144 104 L168 104 L168 180 Z"/>
+  </g>
+</svg>
